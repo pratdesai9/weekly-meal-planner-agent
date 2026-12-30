@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# dataset: download from Kaggle (see README) instead of committing it
+data/*.csv
+data/*.zip
+# local databases and exports (created at runtime)
+state/
+exports/
+eval_runs/tmp/
+# local editor/agent helpers (Streamlit links these into .venv)
+.agents/
+.claude/

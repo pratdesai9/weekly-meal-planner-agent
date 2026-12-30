@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Arial, sans-serif">
+<rect width="1200" height="300" fill="#FCE3BF"/>
+<g stroke="#F5D3A3" stroke-width="2"><path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200"/><path d="M100 0V240M200 0V240M300 0V240M400 0V240M500 0V240M600 0V240M700 0V240M800 0V240M900 0V240M1000 0V240M1100 0V240"/></g>
+<rect y="236" width="1200" height="64" fill="#B9753F"/><rect y="236" width="1200" height="9" fill="#8F552B"/>
+<!-- open fridge -->
+<g><rect x="60" y="22" width="150" height="232" rx="12" fill="#5E9EA0"/><rect x="72" y="34" width="126" height="208" rx="6" fill="#EFFAFA"/>
+<path d="M72 98H198M72 160H198" stroke="#9CC9CA" stroke-width="5"/>
+<path d="M210 22L282 40V262L210 254Z" fill="#4C8789"/><path d="M218 36L272 50V246L218 240Z" fill="#D9EFEF"/>
+<rect x="84" y="56" width="24" height="40" rx="4" fill="#fff" stroke="#7DB4E0" stroke-width="3"/><rect x="84" y="70" width="24" height="12" fill="#7DB4E0"/>
+<rect x="122" y="70" width="58" height="26" rx="4" fill="#FFF3CF" stroke="#E5C878" stroke-width="2"/><text x="151" y="88" font-size="12" text-anchor="middle" fill="#8A6A1F">paneer</text>
+<circle cx="98" cy="144" r="14" fill="#E0412F"/><circle cx="126" cy="144" r="14" fill="#E85443"/><path d="M92 131l6 5 6-5M120 131l6 5 6-5" stroke="#3E8E41" stroke-width="4" fill="none"/>
+<path d="M150 158c-8-22 4-36 10-38 4 12 4 24 0 38zM164 158c-4-20 8-34 18-34 0 14-6 28-14 34z" fill="#3E8E41"/>
+<rect x="82" y="196" width="106" height="38" rx="5" fill="#CFE8E8"/><path d="M96 226l26-18 8 8-28 14z" fill="#F08A35"/><circle cx="158" cy="216" r="13" fill="#8D4A86"/>
+<path d="M228 104l36 7M228 174l36 5" stroke="#9CC9CA" stroke-width="5"/></g>
+<!-- stove and pot -->
+<g><rect x="400" y="204" width="270" height="34" rx="6" fill="#4A4A4F"/><circle cx="440" cy="221" r="8" fill="#D9622B"/><circle cx="630" cy="221" r="8" fill="#D9622B"/>
+<path d="M480 204c4-14 12-8 14-18 6 10 14 6 16 18M540 204c4-14 12-8 14-18 6 10 14 6 16 18" fill="#F59A23"/>
+<rect x="446" y="112" width="178" height="78" rx="14" fill="#C4472B"/><path d="M446 136h-24M624 136h24" stroke="#8F2F1B" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="535" cy="113" rx="89" ry="15" fill="#8F2F1B"/><ellipse cx="535" cy="113" rx="78" ry="10" fill="#F2B134"/>
+<circle cx="505" cy="112" r="6" fill="#3E8E41"/><circle cx="556" cy="115" r="6" fill="#E0412F"/><path d="M580 112L636 34" stroke="#8F552B" stroke-width="9" stroke-linecap="round"/>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85"><path d="M494 88c-14-16 14-26 0-46M532 84c-14-16 14-28 0-50M568 86c-12-14 12-24 0-42"/></g></g>
+<!-- calendar -->
+<g><rect x="750" y="38" width="156" height="150" rx="10" fill="#fff" stroke="#D8B98F" stroke-width="3"/><path d="M750 74V48a10 10 0 0 1 10-10h136a10 10 0 0 1 10 10v26z" fill="#D9622B"/>
+<text x="828" y="64" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">USE SOON</text><path d="M784 28v20M872 28v20" stroke="#6B4A33" stroke-width="7" stroke-linecap="round"/>
+<g fill="#F1E4D2"><rect x="764" y="86" width="24" height="24" rx="3"/><rect x="798" y="86" width="24" height="24" rx="3"/><rect x="832" y="86" width="24" height="24" rx="3"/><rect x="866" y="86" width="24" height="24" rx="3"/><rect x="764" y="118" width="24" height="24" rx="3"/><rect x="832" y="118" width="24" height="24" rx="3"/><rect x="866" y="118" width="24" height="24" rx="3"/><rect x="764" y="150" width="24" height="24" rx="3"/><rect x="798" y="150" width="24" height="24" rx="3"/><rect x="832" y="150" width="24" height="24" rx="3"/><rect x="866" y="150" width="24" height="24" rx="3"/></g>
+<rect x="798" y="118" width="24" height="24" rx="3" fill="#F7C6B8"/><circle cx="810" cy="130" r="19" fill="none" stroke="#D32F2F" stroke-width="4"/></g>
+<!-- back of package -->
+<g transform="rotate(4 1040 150)"><path d="M962 44l8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8V250H962z" fill="#4F8A4C"/>
+<rect x="976" y="60" width="116" height="176" rx="5" fill="#FFFDF5"/><text x="1034" y="80" font-size="13" font-weight="bold" text-anchor="middle" fill="#3B2A20">INGREDIENTS</text>
+<path d="M988 94h92M988 106h80M988 118h88" stroke="#C9BBA8" stroke-width="4"/>
+<rect x="984" y="132" width="100" height="48" rx="4" fill="#FFE9E3" stroke="#D32F2F" stroke-width="3"/><text x="1034" y="150" font-size="12" font-weight="bold" text-anchor="middle" fill="#D32F2F">BEST BEFORE</text><text x="1034" y="170" font-size="15" font-weight="bold" text-anchor="middle" fill="#D32F2F">TOMORROW</text>
+<g fill="#3B2A20"><path d="M992 194h4v32h-4zM1000 194h2v32h-2zM1006 194h6v32h-6zM1016 194h2v32h-2zM1022 194h4v32h-4zM1030 194h2v32h-2zM1036 194h6v32h-6zM1046 194h3v32h-3zM1053 194h5v32h-5zM1062 194h2v32h-2zM1068 194h6v32h-6z"/></g></g>
+</svg>
